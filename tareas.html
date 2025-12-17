@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Tareas</title>
+
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <header>
+        <h1>Guarde sus tareas en un lugar seguro</h1>
+        <p class="subtitulo">..BHM..</p>
+        <img class="carrito" src="img/batmanwolverine.jpg" alt="carrito de compras">
+       <a href="index.html" class="volver">🔙 Volver al inicio</a>
+  <!--SI esta ./img no lo lee github!!! 
+     o tamien si tenia doble png  ./img/favicon.png.png"img/favicon.png.png"-->
+    </header>
+
+ 
+    <main>
+        <section class="formulario-tareas">
+            <form id="formtareas">
+            
+                <input type="hidden" id="idtarea">
+                <div class="campo">
+                    <label for="nombretarea">Nombre de la tarea:</label>
+                    <input type="text" id="nombretarea" placeholder="Ej:...." required>
+                </div>
+
+                <div class="campo">
+                    <label for="accion a realizar">Acción a realizar:</label>
+                    <input type="text" id="accion" placeholder="Ej...." required>
+                </div>
+
+               
+                <div class="campo checkbox">
+                    <label>
+                        <input type="checkbox" id="completa">
+                        Tarea completada
+                    </label>
+                </div>
+
+            
+                <div class="campo boton">
+                    <button type="submit" id="btnGuardar">Agregar Tarea</button>
+                </div>
+            </form>
+        </section>
+        <section class="lista-tareas">
+            <table id="lista" class="tabla-tareas">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Tarea</th>
+                        <th>Acción</th>
+                        <th>Estado</th>
+                        <th>Opciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="idb.min.js"></script>
+    <script src="apps.js"></script>
+</body>
+</html>
